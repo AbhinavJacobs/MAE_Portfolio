@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Automobile Airconditioning System
-description: Portfolio Project (HW #11)
+description: Portfolio Project (HW 11)
 images:
   - /assets/images/P1_PressureCalculations.jpeg
   - /assets/images/P2_R-1234yf_State_Properties.jpeg
