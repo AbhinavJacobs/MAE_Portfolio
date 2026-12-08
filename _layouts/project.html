@@ -15,7 +15,25 @@ layout: default
 
   {% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}
 
-  <img class="project-hero" src="{{ page.image | relative_url }}" alt="{{ page.imagealt }}">
+  {% if page.images %}
+    <div class="project-gallery">
+      {% for img in page.images %}
+        <img
+          class="project-hero"
+          src="{{ img | relative_url }}"
+          alt="{{ page.imagealt }}"
+          style="width: auto; max-width: 100%; height: auto; max-height: none; object-fit: contain; display: block; margin: 1rem auto;"
+        >
+      {% endfor %}
+    </div>
+  {% elsif page.image %}
+    <img
+      class="project-hero"
+      src="{{ page.image | relative_url }}"
+      alt="{{ page.imagealt }}"
+      style="width: auto; max-width: 100%; height: auto; max-height: none; object-fit: contain; display: block; margin: 1rem auto;"
+    >
+  {% endif %}
 
   {{ content }}
 
